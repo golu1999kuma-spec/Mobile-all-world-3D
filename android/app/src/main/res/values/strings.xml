@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Palvale 3D</string>
+    <string name="title_activity_main">Palvale 3D</string>
+    <string name="package_name">com.palvale.game</string>
+    <string name="custom_url_scheme">com.palvale.game</string>
+</resources>

@@ -1,0 +1,9 @@
+{
+	"appId": "com.palvale.game",
+	"appName": "Palvale 3D",
+	"webDir": "dist",
+	"android": {
+		"backgroundColor": "#9ed4e6",
+		"allowMixedContent": false
+	}
+}
