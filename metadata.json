@@ -1,0 +1,6 @@
+{
+  "name": "Palvale 3D",
+  "description": "A lightweight procedural low-poly 3D creature-catching exploration mini-game inspired by Palworld, optimized for mobile with active frustum culling, dynamic chunk streaming, distance LOD, and atmospheric fog.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
